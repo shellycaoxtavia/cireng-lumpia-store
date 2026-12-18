@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const WA_NUMBER = "6281234567890";
+  const WA_NUMBER = "6288980529889";
   const PROMO_CODE = "WEBFRESH10";
   const FREE_SHIPPING_MIN = 75000;
 
