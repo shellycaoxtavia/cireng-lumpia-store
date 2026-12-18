@@ -18,7 +18,7 @@
       stockTone: "stock",
       qcTag: "QC Higienis",
       availNote: "Tersedia setiap hari & booth CFD Minggu pagi",
-      img: "assets/images/cireng-pastel.jpg",
+      img: "cireng-pastel.jpg",
       desc: "Cireng kenyal-renyah dibentuk seperti pastel bertepi rapi dengan isian ayam suwir pedas padat dan bumbu meresap."
     },
     {
@@ -33,7 +33,7 @@
       stockTone: "hot",
       qcTag: "QC Higienis",
       availNote: "Batch fresh pukul 06.30 & 14.30 WIB • Plus saus cuko pedas",
-      img: "assets/images/lumpia-gohyong.jpg",
+      img: "lumpia-gohyong.jpg",
       desc: "Perpaduan kulit lumpia krispi dan isian daging berbumbu ngohiong aromatik yang gurih padat di setiap irisan."
     },
     {
@@ -48,7 +48,7 @@
       stockTone: "stock",
       qcTag: "QC Higienis",
       availNote: "Bumbu kari kaya rempah • Cocok disantap hangat",
-      img: "assets/images/lumpia-gohyong.jpg",
+      img: "lumpia-gohyong.jpg",
       desc: "Isian ayam dan kentang masak kari kental beraroma kapulaga dan kunyit, dibalut kulit lumpia renyah tahan lama."
     },
     {
@@ -63,7 +63,7 @@
       stockTone: "hot",
       qcTag: "QC Higienis",
       availNote: "Tersedia harian & edisi Car Free Day (CFD)",
-      img: "assets/images/lumpia-platter.jpg",
+      img: "lumpia-platter.jpg",
       desc: "Isian gurih pedas berbumbu khas blones dengan tekstur juicy di dalam dan sensasi garing di luar."
     },
     {
@@ -78,7 +78,7 @@
       stockTone: "stock",
       qcTag: "QC Higienis",
       availNote: "Digoreng dadakan saat order masuk agar keju tetap lumer",
-      img: "assets/images/lumpia-platter.jpg",
+      img: "lumpia-platter.jpg",
       desc: "Lumpia renyah isi lelehan keju cheddar-mozzarella dan suwiran ayam gurih, favorit pencinta snack creamy."
     },
     {
@@ -93,7 +93,7 @@
       stockTone: "stock",
       qcTag: "QC Higienis",
       availNote: "Rebung muda pilihan olahan bersih tanpa bau menyengat",
-      img: "assets/images/lumpia-platter.jpg",
+      img: "lumpia-platter.jpg",
       desc: "Varian klasik dengan rebung muda manis-gurih, telur orak-arik, dan bawang putih harum plus acar cabai."
     },
     {
@@ -108,7 +108,7 @@
       stockTone: "hot",
       qcTag: "QC Higienis",
       availNote: "Semua 6 varian dalam 1 box • Hemat Rp4.000",
-      img: "assets/images/lumpia-platter.jpg",
+      img: "lumpia-platter.jpg",
       desc: "Paket cicip semua varian andalan: Gohyong, Kari, Blones, Keju, Rebung, plus ekstra 1 roll Best Seller pilihan."
     },
     {
@@ -123,7 +123,7 @@
       stockTone: "stock",
       qcTag: "Food-Grade Box",
       availNote: "6 Cireng Pastel + 6 Lumpia Mix • Mendekati syarat Gratis Ongkir",
-      img: "assets/images/paket-b2b.jpg",
+      img: "paket-b2b.jpg",
       desc: "Porsi pas untuk 3–5 orang nongkrong, kerja kelompok kampus, atau camilan sore keluarga di rumah."
     },
     {
@@ -138,7 +138,7 @@
       stockTone: "hot",
       qcTag: "Invoice Tersedia",
       availNote: "Gratis ongkir area lokal • Siap 2 jam atau jadwal H-1",
-      img: "assets/images/paket-b2b.jpg",
+      img: "paket-b2b.jpg",
       desc: "Paket praktis untuk rapat kantor, arisan, dan gathering. Berisi 15 Cireng Pastel Ayam Suwir & 15 Lumpia aneka rasa."
     },
     {
@@ -153,7 +153,7 @@
       stockTone: "frozen",
       qcTag: "Segel Kedap Udara",
       availNote: "Tahan 3 bulan di freezer • Siap goreng 5 menit",
-      img: "assets/images/frozen-pack.jpg",
+      img: "frozen-pack.jpg",
       desc: "Cireng pastel setengah matang dalam kemasan vakum higienis + saus sambal kemasan, aman dikirim ke luar kota."
     },
     {
@@ -168,7 +168,7 @@
       stockTone: "frozen",
       qcTag: "Segel Kedap Udara",
       availNote: "Cocok stok kulkas & kirim Paxel ke luar kota",
-      img: "assets/images/frozen-pack.jpg",
+      img: "frozen-pack.jpg",
       desc: "Isi lengkap Gohyong, Kari, Blones, Keju, Rebung, dan Best Seller dalam kondisi beku siap goreng renyah kapan saja."
     },
     {
@@ -183,7 +183,7 @@
       stockTone: "frozen",
       qcTag: "Thermal Pack",
       availNote: "Sudah termasuk ice gel untuk pengiriman luar kota",
-      img: "assets/images/frozen-pack.jpg",
+      img: "frozen-pack.jpg",
       desc: "Bundel hemat isi 15 Cireng Pastel Ayam Suwir + 10 Lumpia mix beku. Praktis untuk stok camilan rumah tangga."
     }
   ];
